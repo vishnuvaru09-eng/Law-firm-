@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Justice & Associates Law Firm</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f6f9;
+}
+header {
+    background: #0a1f44;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+nav {
+    background: #132c63;
+    text-align: center;
+    padding: 10px;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+nav a:hover {
+    color: #ffd700;
+}
+.hero {
+    background: url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f') no-repeat center center/cover;
+    color: white;
+    padding: 100px 20px;
+    text-align: center;
+}
+.hero h1 {
+    font-size: 40px;
+}
+.container {
+    padding: 40px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.contact {
+    background: #132c63;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+footer {
+    background: #0a1f44;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+button {
+    background: #ffd700;
+    border: none;
+    padding: 12px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+}
+button:hover {
+    background: #e6c200;
+}
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 4px;
+    border: none;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Justice & Associates</h1>
+    <p>Professional Legal Representation You Can Trust</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#services">Practice Areas</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <h1>Experienced. Dedicated. Results.</h1>
+    <p>Protecting Your Rights & Fighting For Your Future</p>
+    <button onclick="document.getElementById('contact').scrollIntoView()">Free Consultation</button>
+</section>
+
+<section id="about" class="container">
+    <h2>About Our Firm</h2>
+    <p>
+        With over 15 years of experience, Justice & Associates provides expert legal services 
+        in criminal law, family law, corporate law, and civil litigation. Our mission is to 
+        deliver strategic solutions tailored to each client.
+    </p>
+</section>
+
+<section id="services" class="container">
+    <h2>Practice Areas</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Criminal Defense</h3>
+            <p>Strong defense strategies to protect your rights.</p>
+        </div>
+        <div class="card">
+            <h3>Family Law</h3>
+            <p>Divorce, custody, and family dispute resolution.</p>
+        </div>
+        <div class="card">
+            <h3>Corporate Law</h3>
+            <p>Legal solutions for businesses and entrepreneurs.</p>
+        </div>
+        <div class="card">
+            <h3>Civil Litigation</h3>
+            <p>Representation in complex civil disputes.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Book your free consultation today</p>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+    <p>Email: info@justicefirm.com | Phone: +1 234 567 890</p>
+</section>
+
+<footer>
+    <p>&copy; 2026 Justice & Associates Law Firm. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
